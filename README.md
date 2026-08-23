@@ -1,16 +1,5 @@
-# 💫 About Me: Full Stack Developer & Tech Enthusiast
-As a second-year Bachelor of Commerce student and Full Stack Development learner at Masai School, I blend commercial acumen with cutting-edge technical skills. Currently working at Newral, one of India's top tech agencies, I collaborate with US-based clients and leading Indian edtech startups. My journey in tech began with a passion for building innovative solutions and has evolved into a comprehensive skillset spanning frontend, backend, and cloud technologies.
 
-## 🚀 Professional Experience
-- **Newral** - Full Stack Developer
-  - Working with US-based clients like Assume Chat & Fizz Social
-  - Developing for top Indian edtech startups including Competishun NEET Kaka JEE & Abroad Kaka
-  - Building solutions for OTT Bharat App, Paratalks, and Rezume.dev
 
-- **Eventory** - Intern (3 months)
-  - Enhanced vendor and customer platforms
-  - Implemented payments integration
-  - Developed event booking features
 
 ## 💻 Technical Expertise
 - **Frontend**: React.js, Next.js, TypeScript, HTML, CSS, JavaScript ,ZOD
